@@ -9,3 +9,6 @@ My interests span Full Stack Development, Mobile App Development, Artificial Int
 I'm driven by curiosity, problem-solving, and the opportunity to create technology that makes a real impact.
 
 Currently, I'm expanding my technical expertise through hands-on projects and exploring new ways to create impactful technology.
+
+## 📫 Contact Me
+- Email: Dana.Almoraie@gmail.com
